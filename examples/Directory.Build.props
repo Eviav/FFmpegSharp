@@ -1,0 +1,11 @@
+<Project>
+
+	<PropertyGroup>
+		<Authors>Tom</Authors>
+		<Company>Tom</Company>
+		<Copyright>Copyright © Tom 2026-2030</Copyright>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+	</PropertyGroup>
+
+</Project>

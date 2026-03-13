@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/FFmpegExample/FFmpegExample.csproj" />
+    <Project Path="examples/FileDecoderExample/FileDecoderExample.csproj" />
+    <Project Path="examples/RawDecoderExample/RawDecoderExample.csproj" />
+    <Project Path="examples/UrlDecoderExample/UrlDecoderExample.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FFmpegSharp/FFmpegSharp.csproj" Id="268ba449-7425-4418-9124-e70cebaa71c2" />
+  </Folder>
+</Solution>
